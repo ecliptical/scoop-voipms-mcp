@@ -1,16 +1,16 @@
 {
-  "version": "0.21.6",
+  "version": "0.21.7",
   "description": "Local MCP server for VoIP.ms that keeps your API credentials on this machine",
   "homepage": "https://voipms-mcp.ecliptical.io",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.6/voipms-mcp-x86_64-pc-windows-msvc.zip",
-      "hash": "86b084ade37af0ebd366998ebcd28ff0c700bc30f183a4a72628717258f29973"
+      "url": "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.7/voipms-mcp-x86_64-pc-windows-msvc.zip",
+      "hash": "bfaeec271b48702685ad17c9ee56b04c9fcdda754b699ac2b534693e56c5e8e1"
     },
     "arm64": {
-      "url": "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.6/voipms-mcp-aarch64-pc-windows-msvc.zip",
-      "hash": "238afbfb2498dac010815d827c5cf56736e16dd1d9efb33ffa2fbe22e26f2122"
+      "url": "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.7/voipms-mcp-aarch64-pc-windows-msvc.zip",
+      "hash": "d18836c13d9eebc50bf1d4d7348fdf3cab340297bd377170e4d0dd9bfa3c8391"
     }
   },
   "bin": "voipms-mcp.exe"
